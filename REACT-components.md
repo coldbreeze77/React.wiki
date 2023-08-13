@@ -13,4 +13,4 @@ Stateful class component
 <img width="590" alt="image" src="https://github.com/coldbreeze77/React/assets/62038305/a09c9c84-c842-40d0-adcd-4fea21775cbf">
 
 **Component Summary**
-<img width="628" alt="image" src="https://github.com/coldbreeze77/React/assets/62038305/1dab30e4-ba74-4d51-ae29-a5686980281e">
+<img width="611" alt="image" src="https://github.com/coldbreeze77/React/assets/62038305/b9ae3de9-f537-4229-af71-8d63ad66404a">
