@@ -11,4 +11,6 @@ git config --global user.email "coldbreeze77@outlook.com"
 
 npm install react-router-dom@6
 <p>
-yarn install react-router-dom@
+
+package.json
+"start": "react-scripts --openssl-legacy-provider start",
