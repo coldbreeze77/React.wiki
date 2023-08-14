@@ -1,5 +1,5 @@
 npx create-react-app helloworld
-<br>
+<p>
 npm start
 </p>
 
@@ -9,5 +9,6 @@ npm start
 git config --global user.name "Feroz S" <br>
 git config --global user.email "coldbreeze77@outlook.com"
 
-npm install react-router-dom@
+npm install react-router-dom@6
+<p>
 yarn install react-router-dom@
