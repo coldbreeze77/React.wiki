@@ -12,5 +12,9 @@ git config --global user.email "coldbreeze77@outlook.com"
 npm install react-router-dom@6
 <p>
 
+<br> this to run browser router app
 package.json
 "start": "react-scripts --openssl-legacy-provider start",
+<br>
+Good dev tools:
+npm install -g react-devtools
